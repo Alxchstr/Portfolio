@@ -9,8 +9,10 @@ document.querySelector(".menu-button").addEventListener("click", () => menu.show
 document.getElementById("closeMenu").addEventListener("click", () => menu.close());
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const counterServiceUrl = "";
-const sharedCounterOrigin = counterServiceUrl.replace(/\/+$/, "");
+const counterServiceUrl = "https://alxchstr-portfolio-counter.alxchstr-dev.workers.dev";
+const sharedCounterOrigin = window.location.origin === "https://alxchstr.github.io"
+  ? counterServiceUrl.replace(/\/+$/, "")
+  : "";
 
 function refreshWhileVisible(refresh) {
   const update = () => {
