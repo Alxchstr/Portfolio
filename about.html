@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Alex Chester Maulen's developer portfolio">
   <title>About | Alex Chester Maulen</title>
-  <link rel="stylesheet" href="portfolio.css?v=2">
-  <script defer src="portfolio.js?v=2"></script>
+  <link rel="stylesheet" href="portfolio.css?v=5">
+  <script defer src="portfolio.js?v=3"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content">Skip to content</a>
@@ -16,7 +16,7 @@
       <div class="navlinks"><a href="index.html">Home</a>
 <a href="about.html" aria-current="page">About</a>
 <a href="posts.html">Posts</a>
-<a href="projects.html">Projects</a></div>
+<a href="projects.html?v=compact-4">Projects</a></div>
       <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
     </nav>
   </header>
@@ -34,17 +34,37 @@
       </ul>
       <h2>Tools and technologies</h2>
       <div class="stack"><span class="chip">Unity</span><span class="chip">Construct 2</span><span class="chip">Python</span><span class="chip">Firebase</span><span class="chip">Microsoft Azure</span><span class="chip">Anthropic Claude API</span><span class="chip">OpenAI API</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Autodesk Maya</span><span class="chip">AutoCAD</span><span class="chip">Revit</span><span class="chip">XAMPP</span></div>
+      <details>
+        <summary>Scan to open LinkedIn</summary>
+        <p><a href="https://www.linkedin.com/in/alexchestermaulen/" rel="me"><img src="assets/linkedin-qr.png" alt="QR code for Alex Chester Maulen’s LinkedIn profile" width="168" height="168"></a></p>
+      </details>
     </section>
 
   </main>
-  <footer><div class="wrap foot"><span>© <span id="year"></span> Alex Chester Maulen</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <span>© <span id="year"></span> Alex Chester Maulen</span>
+      <div class="footer-meta">
+        <div class="footer-metrics">
+          <span class="footer-metric"><span class="footer-clock" aria-hidden="true">◷</span> <span>Active time</span> <span id="visit-time">0:00:00</span></span>
+          <span class="footer-metric" id="page-views" hidden></span>
+        </div>
+        <nav class="footer-links" aria-label="Social profiles">
+          <a href="https://github.com/Alxchstr" rel="me">GitHub</a>
+          <a href="https://www.linkedin.com/in/alexchestermaulen/" rel="me">LinkedIn</a>
+          <a href="https://www.instagram.com/alxchstr/" rel="me">Instagram</a>
+        </nav>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
 
   <dialog id="siteMenu" class="site-menu" aria-labelledby="menu-title">
     <div class="menu-heading"><h2 id="menu-title">Navigation</h2><button type="button" class="menu-button" id="closeMenu" autofocus>Close</button></div>
     <nav class="drawer-links" aria-label="Menu navigation"><a href="index.html">Home</a>
 <a href="about.html" aria-current="page">About</a>
 <a href="posts.html">Posts</a>
-<a href="projects.html">Projects</a></nav>
+<a href="projects.html?v=compact-4">Projects</a></nav>
     <fieldset>
       <legend>Appearance</legend>
       <label for="theme">Theme</label>

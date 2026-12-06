@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Alex Chester Maulen's developer portfolio">
   <title>Projects | Alex Chester Maulen</title>
-  <link rel="stylesheet" href="portfolio.css?v=3">
-  <script defer src="portfolio.js?v=2"></script>
+  <link rel="stylesheet" href="portfolio.css?v=5">
+  <script defer src="portfolio.js?v=3"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content">Skip to content</a>
@@ -16,11 +16,11 @@
       <div class="navlinks"><a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="posts.html">Posts</a>
-<a href="projects.html" aria-current="page">Projects</a></div>
+<a href="projects.html?v=compact-4" aria-current="page">Projects</a></div>
       <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
     </nav>
   </header>
-  <main class="wrap page" id="content">
+  <main class="wrap page project-index" id="content">
 <section id="work">
 <div class="sectionhead"><h1>Projects</h1><p class="intro">Work and school projects in software, games, and information systems.</p></div>
 <div class="filters" aria-label="Filter projects">
@@ -33,7 +33,7 @@
         <div class="project-card-body">
           <p class="category">Capstone · School project</p>
           <h2 id="scam-title">Scam or Safe</h2>
-          <p class="desc">An educational game for Windows PC that helps older Filipino adults recognize online scams through simulated phone interactions and everyday digital scenarios.</p>
+          <p class="desc">A Unity PC game that teaches older Filipino adults to spot online scams.</p>
           <div class="tags"><span class="tag">Unity 6 LTS</span><span class="tag">Windows PC</span><span class="tag">Educational Game</span></div>
         </div>
       </a>
@@ -46,7 +46,7 @@
         <div class="project-card-body">
           <p class="category">AI &amp; API integration · Work project</p>
           <h2 id="chatbot-title">AI-Powered CLI Chatbot</h2>
-          <p class="desc">A terminal-based chatbot prototype I built at my previous job. It sends user prompts to external AI models and displays their responses.</p>
+          <p class="desc">A terminal chatbot that sends prompts to Claude and OpenAI APIs.</p>
           <div class="tags"><span class="tag">Anthropic Claude API</span><span class="tag">OpenAI ChatGPT API</span><span class="tag">Microsoft Azure</span></div>
         </div>
       </a>
@@ -59,7 +59,7 @@
         <div class="project-card-body">
           <p class="category">Game development · School project</p>
           <h2 id="arena-title">Arena of Atoms</h2>
-          <p class="desc">An elemental platform-fighting game inspired by competitive brawlers, featuring periodic-table-themed characters, abilities, damage, and knockback.</p>
+          <p class="desc">A Unity platform fighter with elemental abilities, damage, and knockback.</p>
           <div class="tags"><span class="tag">Unity</span><span class="tag">Game Programming</span><span class="tag">Combat Mechanics</span></div>
         </div>
       </a>
@@ -72,7 +72,7 @@
         <div class="project-card-body">
           <p class="category">Web development · School project</p>
           <h2 id="prone-title">ProneHub</h2>
-          <p class="desc">I worked as Backend Developer, building application logic and managing Firebase database structures and data operations.</p>
+          <p class="desc">A web app with Firebase data operations and custom backend logic.</p>
           <div class="tags"><span class="tag">Firebase</span><span class="tag">Web Application</span></div>
         </div>
       </a>
@@ -85,7 +85,7 @@
         <div class="project-card-body">
           <p class="category">Game development · School project</p>
           <h2 id="aswang-title">Outrun the Aswang</h2>
-          <p class="desc">A mobile fitness app that tracks walking and running through gameplay inspired by Filipino folklore.</p>
+          <p class="desc">A mobile fitness game inspired by Filipino folklore.</p>
           <div class="tags"><span class="tag">Mobile Fitness</span><span class="tag">Filipino Folklore</span></div>
         </div>
       </a>
@@ -98,7 +98,7 @@
         <div class="project-card-body">
           <p class="category">Desktop application · Work project</p>
           <h2 id="leads-title">Business Lead Finder Pro</h2>
-          <p class="desc">A Python desktop app that searches for businesses by keyword and location using Google Places and exports results to Excel.</p>
+          <p class="desc">A Python desktop app that finds businesses and exports leads to Excel.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">CustomTkinter</span><span class="tag">Google Places API</span></div>
         </div>
       </a>
@@ -111,7 +111,7 @@
         <div class="project-card-body">
           <p class="category">Systems development · School project</p>
           <h2 id="rfid-title">RFID-EALS</h2>
-          <p class="desc">A school entrance and attendance logging system that uses RFID card scans to record attendance and displays the results in a web dashboard.</p>
+          <p class="desc">An RFID attendance system with a web dashboard for school records.</p>
           <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">ESP32</span></div>
         </div>
       </a>
@@ -124,7 +124,7 @@
         <div class="project-card-body">
           <p class="category">Systems development · School project</p>
           <h2 id="his-title">Hospital Information System</h2>
-          <p class="desc">A hospital information-system project.</p>
+          <p class="desc">A school information-system project for a hospital.</p>
           <div class="tags"><span class="tag">Information System</span><span class="tag">Academic Project</span></div>
         </div>
       </a>
@@ -132,14 +132,30 @@
 </div>
 </section>
   </main>
-  <footer><div class="wrap foot"><span>© <span id="year"></span> Alex Chester Maulen</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <span>© <span id="year"></span> Alex Chester Maulen</span>
+      <div class="footer-meta">
+        <div class="footer-metrics">
+          <span class="footer-metric"><span class="footer-clock" aria-hidden="true">◷</span> <span>Active time</span> <span id="visit-time">0:00:00</span></span>
+          <span class="footer-metric" id="page-views" hidden></span>
+        </div>
+        <nav class="footer-links" aria-label="Social profiles">
+          <a href="https://github.com/Alxchstr" rel="me">GitHub</a>
+          <a href="https://www.linkedin.com/in/alexchestermaulen/" rel="me">LinkedIn</a>
+          <a href="https://www.instagram.com/alxchstr/" rel="me">Instagram</a>
+        </nav>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
 
   <dialog id="siteMenu" class="site-menu" aria-labelledby="menu-title">
     <div class="menu-heading"><h2 id="menu-title">Navigation</h2><button type="button" class="menu-button" id="closeMenu" autofocus>Close</button></div>
     <nav class="drawer-links" aria-label="Menu navigation"><a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="posts.html">Posts</a>
-<a href="projects.html" aria-current="page">Projects</a></nav>
+<a href="projects.html?v=compact-4" aria-current="page">Projects</a></nav>
     <fieldset>
       <legend>Appearance</legend>
       <label for="theme">Theme</label>

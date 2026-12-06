@@ -106,3 +106,101 @@ for (const { control, key } of appearance) {
     }
   });
 }
+
+const visitTime = document.getElementById("visit-time");
+if (visitTime) {
+  const visitKey = "portfolio-active-visit-ms";
+
+  function readVisitTime() {
+    try {
+      const stored = Number(sessionStorage.getItem(visitKey));
+      if (Number.isFinite(stored) && stored >= 0) return stored;
+    } catch {
+      // Active time still works on the current page.
+    }
+    return 0;
+  }
+
+  let elapsed = readVisitTime();
+  let activeSince = document.hidden ? null : performance.now();
+
+  function showVisitTime() {
+    const active = activeSince === null ? 0 : performance.now() - activeSince;
+    const seconds = Math.floor((elapsed + active) / 1000);
+    const hours = Math.floor(seconds / 3600);
+    const minutes = String(Math.floor(seconds / 60) % 60).padStart(2, "0");
+    const remainder = String(seconds % 60).padStart(2, "0");
+    visitTime.textContent = `${hours}:${minutes}:${remainder}`;
+  }
+
+  function pauseVisit() {
+    if (activeSince === null) return;
+    elapsed += performance.now() - activeSince;
+    activeSince = null;
+    try {
+      sessionStorage.setItem(visitKey, String(elapsed));
+    } catch {
+      // The time remains visible for this page.
+    }
+    showVisitTime();
+  }
+
+  function resumeVisit() {
+    if (document.hidden || activeSince !== null) return;
+    elapsed = Math.max(elapsed, readVisitTime());
+    activeSince = performance.now();
+    showVisitTime();
+  }
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) pauseVisit();
+    else resumeVisit();
+  });
+  window.addEventListener("pagehide", pauseVisit);
+  window.addEventListener("pageshow", resumeVisit);
+  setInterval(() => {
+    if (activeSince !== null) showVisitTime();
+  }, 1000);
+  showVisitTime();
+}
+
+const pageViews = document.getElementById("page-views");
+const pageViewsEndpoint = "";
+if (pageViews) {
+  function showPageViews(count, scope) {
+    const unit = count === 1n ? "view" : "views";
+    pageViews.textContent = `${count.toLocaleString("en-US")} ${unit} ${scope}`;
+    pageViews.hidden = false;
+  }
+
+  function recordBrowserView() {
+    const key = "portfolio-page-views";
+    let count = 1n;
+    try {
+      const saved = localStorage.getItem(key);
+      if (saved && /^\d+$/.test(saved)) count += BigInt(saved);
+      localStorage.setItem(key, String(count));
+    } catch {
+      // Browser storage may be disabled.
+    }
+    return count;
+  }
+
+  async function showSharedViews() {
+    try {
+      const response = await fetch(pageViewsEndpoint, {
+        method: "POST",
+        signal: AbortSignal.timeout(6000),
+      });
+      if (!response.ok) throw new Error("View count unavailable.");
+      const { total } = await response.json();
+      if (typeof total !== "string" || !/^\d+$/.test(total)) throw new Error("Invalid view count.");
+      showPageViews(BigInt(total), "total");
+    } catch {
+      // Keep displaying this browser's count if the service is unavailable.
+    }
+  }
+
+  showPageViews(recordBrowserView(), "on this browser");
+  if (pageViewsEndpoint) showSharedViews();
+}

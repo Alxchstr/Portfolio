@@ -1,3 +1,8 @@
+const counterKeys = new Map([
+  ["/clicks", "total"],
+  ["/views", "views"],
+]);
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin");
@@ -11,7 +16,7 @@ export default {
       "Cache-Control": "no-store",
       "Vary": "Origin",
     };
-    if (new URL(request.url).pathname !== "/clicks") {
+    if (!counterKeys.has(new URL(request.url).pathname)) {
       return new Response(null, { status: 404, headers });
     }
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });
@@ -32,14 +37,15 @@ export class ClickCounter {
   }
 
   async fetch(request) {
+    const key = counterKeys.get(new URL(request.url).pathname);
     if (request.method === "GET") {
-      return Response.json({ total: (await this.storage.get("total")) ?? "0" });
+      return Response.json({ total: (await this.storage.get(key)) ?? "0" });
     }
 
     const total = await this.storage.transaction(async transaction => {
-      const previous = (await transaction.get("total")) ?? "0";
+      const previous = (await transaction.get(key)) ?? "0";
       const next = (BigInt(previous) + 1n).toString();
-      await transaction.put("total", next);
+      await transaction.put(key, next);
       return next;
     });
 
