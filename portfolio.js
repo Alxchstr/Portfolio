@@ -167,9 +167,9 @@ if (visitTime) {
 const pageViews = document.getElementById("page-views");
 const pageViewsEndpoint = "";
 if (pageViews) {
-  function showPageViews(count, scope) {
+  function showPageViews(count) {
     const unit = count === 1n ? "view" : "views";
-    pageViews.textContent = `${count.toLocaleString("en-US")} ${unit} ${scope}`;
+    pageViews.textContent = `${count.toLocaleString("en-US")} ${unit}`;
     pageViews.hidden = false;
   }
 
@@ -195,12 +195,25 @@ if (pageViews) {
       if (!response.ok) throw new Error("View count unavailable.");
       const { total } = await response.json();
       if (typeof total !== "string" || !/^\d+$/.test(total)) throw new Error("Invalid view count.");
-      showPageViews(BigInt(total), "total");
+      showPageViews(BigInt(total));
     } catch {
       // Keep displaying this browser's count if the service is unavailable.
     }
   }
 
-  showPageViews(recordBrowserView(), "on this browser");
+  showPageViews(recordBrowserView());
   if (pageViewsEndpoint) showSharedViews();
+}
+
+const backToTop = document.getElementById("back-to-top");
+if (backToTop) {
+  function updateBackToTop() {
+    const page = document.scrollingElement;
+    backToTop.hidden = !page || page.scrollHeight <= page.clientHeight || page.scrollTop <= 0;
+  }
+
+  window.addEventListener("scroll", updateBackToTop, { passive: true });
+  window.addEventListener("resize", updateBackToTop);
+  window.addEventListener("pageshow", updateBackToTop);
+  updateBackToTop();
 }

@@ -9,7 +9,7 @@ for (const filter of filters) {
       button.setAttribute("aria-pressed", String(button === filter));
     }
     for (const card of cards) {
-      card.hidden = category !== "all" && card.dataset.category !== category;
+      card.hidden = category !== "all" && !card.dataset.category.split(/\s+/).includes(category);
     }
   });
 }

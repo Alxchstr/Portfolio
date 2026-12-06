@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alex Chester Maulen's developer portfolio">
+  <title>Project Tracker | Alex Chester Maulen</title>
+  <link rel="stylesheet" href="../../portfolio.css?v=19">
+  <script defer src="../../portfolio.js?v=5"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="../../index.html">alxchstr<span>.prog</span></a>
+      <div class="navlinks"><a href="../../index.html">Home</a>
+<a href="../../about.html">About</a>
+<a href="../../posts.html">Posts</a>
+<a href="../../projects.html?v=media-19">Projects</a></div>
+      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
+    </nav>
+  </header>
+  <main class="wrap page" id="content">
+    <article class="project-detail">
+      <nav class="project-breadcrumb" aria-label="Breadcrumb"><a href="../../projects.html?v=media-19">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Project Tracker</span></nav>
+      <div class="project-detail-header">
+        <p class="category">Mobile app · School project</p>
+        <h1>Project Tracker</h1>
+        <div class="tags"><span class="tag">Android</span><span class="tag">Firebase</span><span class="tag">Task management</span></div>
+      </div>
+      <div class="project-detail-body">
+        <p class="lead">Project Tracker is a mobile app for organizing projects and keeping track of their tasks. The Android test build shows a sign-in screen, a project list, project details, and a task board.</p>
+        <section class="project-demo">
+          <h2>Mobile walkthrough</h2>
+          <video controls playsinline preload="metadata" width="280" height="622" aria-label="Project Tracker Android app walkthrough">
+              <source src="mobile-demo.mp4" type="video/mp4">
+              <a href="mobile-demo.mp4">Open the video</a>.
+            </video>
+        </section>
+        <section class="project-demo">
+          <h2>Screenshots</h2>
+          <div class="project-gallery project-gallery-mobile">
+            <figure><a href="sign-in.webp"><img src="sign-in.webp" alt="Sign-in screen" loading="lazy" width="160" height="356"></a><figcaption>Sign-in screen</figcaption></figure>
+            <figure><a href="projects.webp"><img src="projects.webp" alt="Project list" loading="lazy" width="160" height="356"></a><figcaption>Project list</figcaption></figure>
+            <figure><a href="new-project.webp"><img src="new-project.webp" alt="Create a project" loading="lazy" width="160" height="356"></a><figcaption>Create a project</figcaption></figure>
+            <figure><a href="project-details.webp"><img src="project-details.webp" alt="Project details" loading="lazy" width="160" height="356"></a><figcaption>Project details</figcaption></figure>
+            <figure><a href="task-board.webp"><img src="task-board.webp" alt="Task board" loading="lazy" width="160" height="356"></a><figcaption>Task board</figcaption></figure>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <span>© <span id="year"></span> Alex Chester Maulen</span>
+      <div class="footer-meta">
+        <div class="footer-metrics">
+          <span class="footer-metric"><span class="footer-clock" aria-hidden="true">◷</span> <span>Active time</span> <span id="visit-time">0:00:00</span></span>
+          <span class="footer-metric" id="page-views" hidden></span>
+        </div>
+        <nav class="footer-links" aria-label="Social profiles">
+          <a href="https://github.com/Alxchstr" rel="me">GitHub</a>
+          <a href="https://www.linkedin.com/in/alexchestermaulen/" rel="me">LinkedIn</a>
+          <a href="https://www.instagram.com/alxchstr/" rel="me">Instagram</a>
+        </nav>
+        <a href="#top" id="back-to-top" hidden>Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="siteMenu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-heading"><h2 id="menu-title">Navigation</h2><button type="button" class="menu-button" id="closeMenu" autofocus>Close</button></div>
+    <nav class="drawer-links" aria-label="Menu navigation"><a href="../../index.html">Home</a>
+<a href="../../about.html">About</a>
+<a href="../../posts.html">Posts</a>
+<a href="../../projects.html?v=media-19">Projects</a></nav>
+    <fieldset>
+      <legend>Appearance</legend>
+      <label for="theme">Theme</label>
+      <select id="theme"><option value="forest">Forest dark</option><option value="paper">Paper light</option></select>
+      <label for="accent">Accent color</label>
+      <select id="accent"><option value="moss">Moss</option><option value="sky">Sky</option><option value="amber">Amber</option></select>
+      <label class="check"><input id="texture" type="checkbox"> Dotted background</label>
+    </fieldset>
+  </dialog>
+</body>
+</html>
