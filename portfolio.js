@@ -9,12 +9,24 @@ document.querySelector(".menu-button").addEventListener("click", () => menu.show
 document.getElementById("closeMenu").addEventListener("click", () => menu.close());
 document.getElementById("year").textContent = new Date().getFullYear();
 
+const counterServiceUrl = "";
+const sharedCounterOrigin = counterServiceUrl.replace(/\/+$/, "");
+
+function refreshWhileVisible(refresh) {
+  const update = () => {
+    if (!document.hidden) refresh();
+  };
+  setInterval(update, 15000);
+  document.addEventListener("visibilitychange", update);
+}
+
 const clickButton = document.getElementById("click-me");
 if (clickButton) {
   const display = document.getElementById("click-count");
   const status = document.getElementById("click-status");
   const service = document.getElementById("click-service");
-  const endpoint = clickButton.dataset.endpoint;
+  const endpoint = sharedCounterOrigin && `${sharedCounterOrigin}/clicks`;
+  let latestTotal = -1n;
   const key = "portfolio-click-count";
   let count = 0n;
 
@@ -36,11 +48,15 @@ if (clickButton) {
   async function refreshTotal(method) {
     service.hidden = true;
     try {
-      const response = await fetch(endpoint, { method, signal: AbortSignal.timeout(6000) });
+      const response = await fetch(endpoint, { method, keepalive: method === "POST", signal: AbortSignal.timeout(6000) });
       if (!response.ok) throw new Error("Counter request failed.");
       const { total } = await response.json();
       if (typeof total !== "string" || !/^\d+$/.test(total)) throw new Error("Invalid counter total.");
-      display.textContent = BigInt(total).toLocaleString("en-US");
+      const next = BigInt(total);
+      if (next >= latestTotal) {
+        latestTotal = next;
+        display.textContent = latestTotal.toLocaleString("en-US");
+      }
     } catch {
       service.textContent = method === "POST" ? "Your click was saved on this device. The shared total could not be confirmed." : "Shared total currently unavailable.";
       service.hidden = false;
@@ -54,10 +70,10 @@ if (clickButton) {
     document.getElementById("click-explanation").textContent =
       "The total counts clicks from everyone using this site. Your personal count is saved in this browser.";
     display.textContent = "…";
-    clickButton.disabled = true;
-    refreshTotal("GET").finally(() => { clickButton.disabled = false; });
+    refreshTotal("GET");
+    refreshWhileVisible(() => refreshTotal("GET"));
   }
-  clickButton.addEventListener("click", async () => {
+  clickButton.addEventListener("click", () => {
     count = readCount() + 1n;
     try {
       localStorage.setItem(key, String(count));
@@ -65,14 +81,7 @@ if (clickButton) {
       // The current visitor can still see the count.
     }
     showPersonalCount();
-    if (endpoint) {
-      clickButton.disabled = true;
-      try {
-        await refreshTotal("POST");
-      } finally {
-        clickButton.disabled = false;
-      }
-    }
+    if (endpoint) refreshTotal("POST");
   });
 }
 
@@ -165,7 +174,7 @@ if (visitTime) {
 }
 
 const pageViews = document.getElementById("page-views");
-const pageViewsEndpoint = "";
+const pageViewsEndpoint = sharedCounterOrigin && `${sharedCounterOrigin}/views`;
 if (pageViews) {
   function showPageViews(count) {
     const unit = count === 1n ? "view" : "views";
@@ -186,23 +195,33 @@ if (pageViews) {
     return count;
   }
 
-  async function showSharedViews() {
+  let latestViewTotal = -1n;
+
+  async function showSharedViews(method) {
     try {
       const response = await fetch(pageViewsEndpoint, {
-        method: "POST",
+        method,
+        keepalive: method === "POST",
         signal: AbortSignal.timeout(6000),
       });
       if (!response.ok) throw new Error("View count unavailable.");
       const { total } = await response.json();
       if (typeof total !== "string" || !/^\d+$/.test(total)) throw new Error("Invalid view count.");
-      showPageViews(BigInt(total));
+      const next = BigInt(total);
+      if (next >= latestViewTotal) {
+        latestViewTotal = next;
+        showPageViews(latestViewTotal);
+      }
     } catch {
       // Keep displaying this browser's count if the service is unavailable.
     }
   }
 
   showPageViews(recordBrowserView());
-  if (pageViewsEndpoint) showSharedViews();
+  if (pageViewsEndpoint) {
+    showSharedViews("POST");
+    refreshWhileVisible(() => showSharedViews("GET"));
+  }
 }
 
 const backToTop = document.getElementById("back-to-top");
