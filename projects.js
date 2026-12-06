@@ -1,15 +1,15 @@
 const details={
 scam:{category:"Capstone · School project",title:"Scam or Safe",description:"A 2D educational game for Windows PC developed with Unity 6 LTS to help older Filipino adults recognize online scams. It uses Tagalog/Taglish scenarios through simulated phone notifications, messages, and emails.",tags:["Unity 6 LTS","Windows PC","20 cases","5 offline chapters"],extra:"<p><b>Known project details</b></p><ul><li>Interactive phone-simulation interface.</li><li>20 portrait-oriented cases.</li><li>Five offline chapters.</li><li>Minigames were part of the planned gameplay.</li></ul>"},
 chatbot:{
-  category:"AI integration · Work project",
+  category:"AI & API integration · Work project",
   title:"AI-Powered CLI Chatbot",
   description:"At my previous job, I built and ran a working chatbot prototype that integrated the Anthropic Claude API and OpenAI ChatGPT API. The chatbot sent user prompts to an AI model through its API and displayed the generated responses in the terminal. I also worked with Microsoft Azure as part of the development environment.",
   tags:["Anthropic Claude API","OpenAI ChatGPT API","Microsoft Azure","Command line"],
   extra:"<h4>Key skills</h4><ul><li>AI API integration and request-response handling</li><li>Command-line application development</li><li>Working with Microsoft Azure in a development environment</li></ul>"
 },
-arena:{category:"Game development · School project",title:"Arena of Atoms",description:"A platform-fighting game inspired by Super Smash Bros. and Brawlhalla. I worked on this game as Lead Programmer.",tags:["Unity","Lead Programmer","Elemental abilities","Damage & knockback"],extra:"<p><b>Known gameplay details</b></p><ul><li>Characters/elements include Viper, Carbon, H₂O, and Iron.</li><li>Abilities are inspired by periodic-table elements.</li><li>Includes damage, knockback, and three-stock gameplay.</li></ul>"},
-prone:{category:"Web development · School project",title:"ProneHub",description:"A web application project associated with a Firebase backend.",tags:["Firebase","Web application"],extra:"",url:"https://pronehub-be76b.web.app"},
-aswang:{category:"Game development · School project",title:"Outrun the Aswang",description:"A horror game project inspired by Filipino folklore.",tags:["Horror game","Filipino folklore"],extra:""},
+arena:{category:"Game development · School project",title:"Arena of Atoms",description:"A platform-fighting game inspired by Super Smash Bros. and Brawlhalla. As Lead Programmer, I developed core gameplay mechanics and tested and debugged gameplay systems.",tags:["Unity","Lead Programmer","Elemental abilities","Damage & knockback"],extra:"<p><b>Known gameplay details</b></p><ul><li>Characters/elements include Viper, Carbon, H₂O, and Iron.</li><li>Abilities are inspired by periodic-table elements.</li><li>Includes damage, knockback, and three-stock gameplay.</li></ul>"},
+prone:{category:"Web development · School project",title:"ProneHub",description:"I worked as Backend Developer on ProneHub. I built application logic, managed Firebase database structures and data operations, and used GitHub for team collaboration.",tags:["Backend Developer","Firebase","GitHub"],extra:"",url:"https://pronehub-be76b.web.app"},
+aswang:{category:"Game development · School project",title:"Outrun the Aswang",description:"I worked as a game developer and programmer on a mobile fitness app that tracks walking and running through gameplay inspired by Filipino folklore. I used GitHub for version control and team collaboration.",tags:["Mobile fitness","Filipino folklore","GitHub"],extra:""},
 leads:{
   category:"Desktop application · Work project",
   title:"Business Lead Finder Pro",
@@ -20,7 +20,7 @@ leads:{
 rfid:{
   category:"Systems development · School project",
   title:"RFID-EALS",
-  description:"The RFID School Entrance and Attendance Logging System pairs an ESP32 RFID reader with a web app for recording and reviewing school attendance.",
+  description:"The RFID School Entrance and Attendance Logging System pairs an ESP32 RFID reader with a web app for recording and reviewing school attendance. I worked on development and deployment, as well as testing and debugging.",
   tags:["React","Node.js","Express","MySQL","ESP32","MFRC522"],
   extra:"<ul><li>Dashboard for reviewing attendance logs and reports.</li><li>Pages for managing students and RFID cards.</li><li>ESP32 firmware for reading RFID cards.</li></ul>",
   url:"https://frontend-pied-theta-b49489eb4d.vercel.app/dashboard"
