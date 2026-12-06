@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Alex Chester Maulen's developer portfolio">
   <title>Projects | Alex Chester Maulen</title>
-  <link rel="stylesheet" href="portfolio.css?v=2">
+  <link rel="stylesheet" href="portfolio.css?v=3">
   <script defer src="portfolio.js?v=2"></script>
 </head>
 <body id="top">
@@ -26,42 +26,109 @@
 <div class="filters" aria-label="Filter projects">
 <button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="games" aria-pressed="false">Games</button><button class="filter" data-filter="ai" aria-pressed="false">AI</button><button class="filter" data-filter="web" aria-pressed="false">Web apps</button><button class="filter" data-filter="systems" aria-pressed="false">Systems</button>
 </div>
-<div class="grid" id="projectGrid">
-<article class="card" id="scam" data-category="games"><div class="cardbody"><div class="topline"><span class="category">Capstone · School project</span><span class="status">Featured</span></div><h2>Scam or Safe</h2><p class="desc">An educational game for Windows PC that helps older Filipino adults recognize online scams through simulated phone interactions and everyday digital scenarios.</p><div class="tags"><span class="tag">Unity 6 LTS</span><span class="tag">Windows PC</span><span class="tag">Educational Game</span></div><div class="bottom"><button class="textbtn" data-project="scam">View details ↗</button><span class="ext">Thesis / Capstone</span></div></div></article>
-<article class="card" id="chatbot" data-category="ai">
-  
-  <div class="cardbody">
-    <div class="topline"><span class="category">AI &amp; API integration · Work project</span><span class="status">Working prototype</span></div>
-    <h2>AI-Powered CLI Chatbot</h2>
-    <p class="desc">A terminal-based chatbot prototype I built at my previous job. It sends user prompts to external AI models and displays their responses.</p>
-    <div class="tags"><span class="tag">Anthropic Claude API</span><span class="tag">OpenAI ChatGPT API</span><span class="tag">Microsoft Azure</span></div>
-    <div class="bottom"><button class="textbtn" data-project="chatbot">View details ↗</button><span class="ext">Terminal-based</span></div>
-  </div>
-</article>
-<article class="card" id="arena" data-category="games"><div class="cardbody"><div class="topline"><span class="category">Game development · School project</span><span class="status">Lead Programmer</span></div><h2>Arena of Atoms</h2><p class="desc">An elemental platform-fighting game inspired by competitive brawlers, featuring periodic-table-themed characters, abilities, damage, and knockback.</p><div class="tags"><span class="tag">Unity</span><span class="tag">Game Programming</span><span class="tag">Combat Mechanics</span></div><div class="bottom"><button class="textbtn" data-project="arena">View details ↗</button></div></div></article>
-<article class="card" id="prone" data-category="web"><div class="cardbody"><div class="topline"><span class="category">Web development · School project</span><span class="status">Firebase</span></div><h2>ProneHub</h2><p class="desc">I worked as Backend Developer, building application logic and managing Firebase database structures and data operations.</p><div class="tags"><span class="tag">Firebase</span><span class="tag">Web Application</span></div><div class="bottom"><button class="textbtn" data-project="prone">View details ↗</button><a class="ext" href="https://pronehub-be76b.web.app" target="_blank" rel="noopener">Open project ↗</a></div></div></article>
-<article class="card" id="aswang" data-category="games"><div class="cardbody"><div class="topline"><span class="category">Game development · School project</span></div><h2>Outrun the Aswang</h2><p class="desc">A mobile fitness app that tracks walking and running through gameplay inspired by Filipino folklore.</p><div class="tags"><span class="tag">Mobile Fitness</span><span class="tag">Filipino Folklore</span></div><div class="bottom"><button class="textbtn" data-project="aswang">View details ↗</button></div></div></article>
-<article class="card" id="leads" data-category="systems">
-  
-  <div class="cardbody">
-    <div class="topline"><span class="category">Desktop application · Work project</span><span class="status">Excel export</span></div>
-    <h2>Business Lead Finder Pro</h2>
-    <p class="desc">A Python desktop app that searches for businesses by keyword and location using Google Places and exports results to Excel.</p>
-    <div class="tags"><span class="tag">Python</span><span class="tag">CustomTkinter</span><span class="tag">Google Places API</span></div>
-    <div class="bottom"><button class="textbtn" data-project="leads">View details ↗</button><span class="ext">Sample export: 3,520 rows</span></div>
-  </div>
-</article>
-<article class="card" id="rfid" data-category="systems">
-  
-  <div class="cardbody">
-    <div class="topline"><span class="category">Systems development · School project</span><span class="status">Dashboard</span></div>
-    <h2>RFID-EALS</h2>
-    <p class="desc">A school entrance and attendance logging system that uses RFID card scans to record attendance and displays the results in a web dashboard.</p>
-    <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">ESP32</span></div>
-    <div class="bottom"><button class="textbtn" data-project="rfid">View details ↗</button><a class="ext" href="https://frontend-pied-theta-b49489eb4d.vercel.app/dashboard" target="_blank" rel="noopener">Open dashboard ↗</a></div>
-  </div>
-</article>
-<article class="card" id="his" data-category="systems"><div class="cardbody"><div class="topline"><span class="category">Systems development · School project</span></div><h2>Hospital Information System</h2><p class="desc">A hospital information-system project.</p><div class="tags"><span class="tag">Information System</span><span class="tag">Academic Project</span></div><div class="bottom"><button class="textbtn" data-project="his">View details ↗</button></div></div></article>
+<div class="project-grid" id="projectGrid">
+<article class="card project-card" id="scam" data-category="games">
+      <a class="project-link" href="projects/scam-or-safe/index.html" aria-labelledby="scam-title">
+        <div class="project-cover"><img src="projects/scam-or-safe/menu.webp" alt="" width="1280" height="720"></div>
+        <div class="project-card-body">
+          <p class="category">Capstone · School project</p>
+          <h2 id="scam-title">Scam or Safe</h2>
+          <p class="desc">An educational game for Windows PC that helps older Filipino adults recognize online scams through simulated phone interactions and everyday digital scenarios.</p>
+          <div class="tags"><span class="tag">Unity 6 LTS</span><span class="tag">Windows PC</span><span class="tag">Educational Game</span></div>
+        </div>
+      </a>
+    </article>
+<article class="card project-card" id="chatbot" data-category="ai">
+      <a class="project-link" href="projects/ai-powered-cli-chatbot/index.html" aria-labelledby="chatbot-title">
+        <div class="project-cover project-illustration cover-chatbot" aria-hidden="true">
+          <div class="cover-label"><span>Command line</span><strong>AI-Powered CLI Chatbot</strong><span>Prompt → API → Response</span></div>
+        </div>
+        <div class="project-card-body">
+          <p class="category">AI &amp; API integration · Work project</p>
+          <h2 id="chatbot-title">AI-Powered CLI Chatbot</h2>
+          <p class="desc">A terminal-based chatbot prototype I built at my previous job. It sends user prompts to external AI models and displays their responses.</p>
+          <div class="tags"><span class="tag">Anthropic Claude API</span><span class="tag">OpenAI ChatGPT API</span><span class="tag">Microsoft Azure</span></div>
+        </div>
+      </a>
+    </article>
+<article class="card project-card" id="arena" data-category="games">
+      <a class="project-link" href="projects/arena-of-atoms/index.html" aria-labelledby="arena-title">
+        <div class="project-cover project-illustration cover-arena" aria-hidden="true">
+          <div class="cover-label"><span>Unity · Platform fighter</span><strong>Arena of Atoms</strong><span>Abilities / Damage / Knockback</span></div>
+        </div>
+        <div class="project-card-body">
+          <p class="category">Game development · School project</p>
+          <h2 id="arena-title">Arena of Atoms</h2>
+          <p class="desc">An elemental platform-fighting game inspired by competitive brawlers, featuring periodic-table-themed characters, abilities, damage, and knockback.</p>
+          <div class="tags"><span class="tag">Unity</span><span class="tag">Game Programming</span><span class="tag">Combat Mechanics</span></div>
+        </div>
+      </a>
+    </article>
+<article class="card project-card" id="prone" data-category="web">
+      <a class="project-link" href="projects/pronehub/index.html" aria-labelledby="prone-title">
+        <div class="project-cover project-illustration cover-prone" aria-hidden="true">
+          <div class="cover-label"><span>Web application</span><strong>ProneHub</strong><span>Application logic → Firebase</span></div>
+        </div>
+        <div class="project-card-body">
+          <p class="category">Web development · School project</p>
+          <h2 id="prone-title">ProneHub</h2>
+          <p class="desc">I worked as Backend Developer, building application logic and managing Firebase database structures and data operations.</p>
+          <div class="tags"><span class="tag">Firebase</span><span class="tag">Web Application</span></div>
+        </div>
+      </a>
+    </article>
+<article class="card project-card" id="aswang" data-category="games">
+      <a class="project-link" href="projects/outrun-the-aswang/index.html" aria-labelledby="aswang-title">
+        <div class="project-cover project-illustration cover-aswang" aria-hidden="true">
+          <div class="cover-label"><span>Mobile fitness</span><strong>Outrun the Aswang</strong><span>Walk → Run → Track</span></div>
+        </div>
+        <div class="project-card-body">
+          <p class="category">Game development · School project</p>
+          <h2 id="aswang-title">Outrun the Aswang</h2>
+          <p class="desc">A mobile fitness app that tracks walking and running through gameplay inspired by Filipino folklore.</p>
+          <div class="tags"><span class="tag">Mobile Fitness</span><span class="tag">Filipino Folklore</span></div>
+        </div>
+      </a>
+    </article>
+<article class="card project-card" id="leads" data-category="systems">
+      <a class="project-link" href="projects/business-lead-finder-pro/index.html" aria-labelledby="leads-title">
+        <div class="project-cover project-illustration cover-leads" aria-hidden="true">
+          <div class="cover-label"><span>Python desktop application</span><strong>Business Lead Finder Pro</strong><span>Google Places → Excel</span></div>
+        </div>
+        <div class="project-card-body">
+          <p class="category">Desktop application · Work project</p>
+          <h2 id="leads-title">Business Lead Finder Pro</h2>
+          <p class="desc">A Python desktop app that searches for businesses by keyword and location using Google Places and exports results to Excel.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">CustomTkinter</span><span class="tag">Google Places API</span></div>
+        </div>
+      </a>
+    </article>
+<article class="card project-card" id="rfid" data-category="systems">
+      <a class="project-link" href="projects/rfid-eals/index.html" aria-labelledby="rfid-title">
+        <div class="project-cover project-illustration cover-rfid" aria-hidden="true">
+          <div class="cover-label"><span>Attendance system</span><strong>RFID-EALS</strong><span>RFID tap → Attendance log</span></div>
+        </div>
+        <div class="project-card-body">
+          <p class="category">Systems development · School project</p>
+          <h2 id="rfid-title">RFID-EALS</h2>
+          <p class="desc">A school entrance and attendance logging system that uses RFID card scans to record attendance and displays the results in a web dashboard.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">ESP32</span></div>
+        </div>
+      </a>
+    </article>
+<article class="card project-card" id="his" data-category="systems">
+      <a class="project-link" href="projects/hospital-information-system/index.html" aria-labelledby="his-title">
+        <div class="project-cover project-illustration cover-his" aria-hidden="true">
+          <div class="cover-label"><span>Academic project</span><strong>Hospital Information System</strong><span>Hospital information system</span></div>
+        </div>
+        <div class="project-card-body">
+          <p class="category">Systems development · School project</p>
+          <h2 id="his-title">Hospital Information System</h2>
+          <p class="desc">A hospital information-system project.</p>
+          <div class="tags"><span class="tag">Information System</span><span class="tag">Academic Project</span></div>
+        </div>
+      </a>
+    </article>
 </div>
 </section>
   </main>
@@ -82,15 +149,6 @@
       <label class="check"><input id="texture" type="checkbox"> Dotted background</label>
     </fieldset>
   </dialog>
-<dialog class="modal" id="projectDialog" aria-labelledby="modalTitle">
-  <button type="button" class="close" id="close" aria-label="Close project details" autofocus>×</button>
-  <div class="kicker" id="modalCategory"></div>
-  <h3 id="modalTitle"></h3>
-  <p id="modalDescription"></p>
-  <div class="tags" id="modalTags"></div>
-  <div id="modalExtra"></div>
-  <div id="modalActions"></div>
-</dialog>
-<script defer src="projects.js?v=3"></script>
+<script defer src="projects.js?v=4"></script>
 </body>
 </html>
