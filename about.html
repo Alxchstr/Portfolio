@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alex Chester Maulen's developer portfolio">
+  <title>About | Alex Chester Maulen</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html">alxchstr<span>.prog</span></a>
+      <div class="navlinks"><a href="index.html">Home</a>
+<a href="about.html" aria-current="page">About</a>
+<a href="posts.html">Posts</a>
+<a href="projects.html">Projects</a></div>
+      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
+    </nav>
+  </header>
+  <main class="wrap page" id="content">
+
+    <section class="reading" aria-labelledby="about-title">
+      <p class="kicker">Alex Chester Maulen</p>
+      <h1 id="about-title">About me</h1>
+      <p class="lead">My school projects span game development and information systems. I worked on a Unity capstone about scam awareness for older Filipino adults and served as lead programmer on Arena of Atoms.</p>
+      <h2>Previous work</h2>
+      <p>I built <a href="projects.html#leads">Business Lead Finder Pro</a>, a Python desktop tool for finding business leads and exporting them to Excel. I also built an <a href="projects.html#chatbot">AI-powered CLI chatbot</a> that sent terminal prompts to Claude and OpenAI APIs.</p>
+      <h2>Tools and technologies</h2>
+      <div class="stack"><span class="chip">Unity</span><span class="chip">Construct 2</span><span class="chip">Python</span><span class="chip">Firebase</span><span class="chip">Microsoft Azure</span><span class="chip">Anthropic Claude API</span><span class="chip">OpenAI API</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Autodesk Maya</span><span class="chip">AutoCAD</span><span class="chip">Revit</span><span class="chip">XAMPP</span></div>
+    </section>
+
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Alex Chester Maulen</span><a href="#top">Back to top ↑</a></div></footer>
+
+  <dialog id="siteMenu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-heading"><h2 id="menu-title">Navigation</h2><button type="button" class="menu-button" id="closeMenu" autofocus>Close</button></div>
+    <nav class="drawer-links" aria-label="Menu navigation"><a href="index.html">Home</a>
+<a href="about.html" aria-current="page">About</a>
+<a href="posts.html">Posts</a>
+<a href="projects.html">Projects</a></nav>
+    <fieldset>
+      <legend>Appearance</legend>
+      <label for="theme">Theme</label>
+      <select id="theme"><option value="forest">Forest dark</option><option value="paper">Paper light</option></select>
+      <label for="accent">Accent color</label>
+      <select id="accent"><option value="moss">Moss</option><option value="sky">Sky</option><option value="amber">Amber</option></select>
+      <label class="check"><input id="texture" type="checkbox"> Dotted background</label>
+    </fieldset>
+  </dialog>
+
+</body>
+</html>

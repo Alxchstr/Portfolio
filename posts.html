@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alex Chester Maulen's developer portfolio">
+  <title>Posts | Alex Chester Maulen</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html">alxchstr<span>.prog</span></a>
+      <div class="navlinks"><a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="posts.html" aria-current="page">Posts</a>
+<a href="projects.html">Projects</a></div>
+      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
+    </nav>
+  </header>
+  <main class="wrap page" id="content">
+
+    <section class="reading" aria-labelledby="posts-title">
+      <h1 id="posts-title">Posts</h1>
+      <p class="lead">Short technical notes from my projects.</p>
+      <details id="excel-export">
+        <summary>Keeping duplicate leads out of Excel</summary>
+        <p>Business Lead Finder Pro tracks Google Place IDs in its Excel export. When a lead with the same ID is exported again, the exporter skips it. A local test confirmed that the first export added the sample lead and the second detected the duplicate.</p>
+        <a href="projects.html#leads">Business Lead Finder Pro ↗</a>
+      </details>
+      <details id="terminal-chatbot">
+        <summary>How the terminal chatbot handles a prompt</summary>
+        <p>The prototype takes a prompt from a terminal, sends it to an external AI model through its API, and displays the response in the same terminal. I integrated Anthropic Claude and OpenAI APIs and worked with Microsoft Azure as part of the development environment.</p>
+        <a href="projects.html#chatbot">AI-Powered CLI Chatbot ↗</a>
+      </details>
+    </section>
+
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Alex Chester Maulen</span><a href="#top">Back to top ↑</a></div></footer>
+
+  <dialog id="siteMenu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-heading"><h2 id="menu-title">Navigation</h2><button type="button" class="menu-button" id="closeMenu" autofocus>Close</button></div>
+    <nav class="drawer-links" aria-label="Menu navigation"><a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="posts.html" aria-current="page">Posts</a>
+<a href="projects.html">Projects</a></nav>
+    <fieldset>
+      <legend>Appearance</legend>
+      <label for="theme">Theme</label>
+      <select id="theme"><option value="forest">Forest dark</option><option value="paper">Paper light</option></select>
+      <label for="accent">Accent color</label>
+      <select id="accent"><option value="moss">Moss</option><option value="sky">Sky</option><option value="amber">Amber</option></select>
+      <label class="check"><input id="texture" type="checkbox"> Dotted background</label>
+    </fieldset>
+  </dialog>
+
+</body>
+</html>

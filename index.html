@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alex Chester Maulen's developer portfolio">
+  <title>Home | Alex Chester Maulen</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html">alxchstr<span>.prog</span></a>
+      <div class="navlinks"><a href="index.html" aria-current="page">Home</a>
+<a href="about.html">About</a>
+<a href="posts.html">Posts</a>
+<a href="projects.html">Projects</a></div>
+      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
+    </nav>
+  </header>
+  <main class="wrap page" id="content">
+
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="kicker">Developer portfolio</p>
+        <h1 id="name">Alex Chester Maulen</h1>
+        <p class="lead">I build games, web apps, and tools. My projects span a Unity capstone on scam awareness, a Python tool for finding business leads, and a terminal-based AI chatbot.</p>
+        <div class="hero-links"><a class="action" href="projects.html">Browse projects ↗</a><a href="about.html">About me</a></div>
+        <div class="hero-links">
+          <button class="menu-button" type="button" id="click-me">Click me</button>
+          <span id="click-status" role="status"><strong id="click-count">0</strong> clicks<span id="click-feedback"></span></span>
+        </div>
+      </div>
+      <div class="monogram" aria-hidden="true">AC</div>
+    </section>
+    <section aria-labelledby="featured">
+      <div class="section-title"><h2 id="featured">Featured projects</h2><a href="projects.html">All projects ↗</a></div>
+      <div class="featured">
+        <a href="projects.html#scam"><span class="category">Capstone · Windows PC</span><h3>Scam or Safe</h3><p>Practice spotting online scams in simulated phone interactions.</p></a>
+        <a href="projects.html#leads"><span class="category">Work project · Python</span><h3>Business Lead Finder Pro</h3><p>Search for businesses by location and export leads to Excel.</p></a>
+        <a href="projects.html#rfid"><span class="category">School project · RFID</span><h3>RFID-EALS</h3><p>Record school attendance with RFID scans and review it in a dashboard.</p></a>
+      </div>
+    </section>
+
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Alex Chester Maulen</span><a href="#top">Back to top ↑</a></div></footer>
+
+  <dialog id="siteMenu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-heading"><h2 id="menu-title">Navigation</h2><button type="button" class="menu-button" id="closeMenu" autofocus>Close</button></div>
+    <nav class="drawer-links" aria-label="Menu navigation"><a href="index.html" aria-current="page">Home</a>
+<a href="about.html">About</a>
+<a href="posts.html">Posts</a>
+<a href="projects.html">Projects</a></nav>
+    <fieldset>
+      <legend>Appearance</legend>
+      <label for="theme">Theme</label>
+      <select id="theme"><option value="forest">Forest dark</option><option value="paper">Paper light</option></select>
+      <label for="accent">Accent color</label>
+      <select id="accent"><option value="moss">Moss</option><option value="sky">Sky</option><option value="amber">Amber</option></select>
+      <label class="check"><input id="texture" type="checkbox"> Dotted background</label>
+    </fieldset>
+  </dialog>
+
+</body>
+</html>

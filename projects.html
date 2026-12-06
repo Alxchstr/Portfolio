@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alex Chester Maulen's developer portfolio">
+  <title>Projects | Alex Chester Maulen</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html">alxchstr<span>.prog</span></a>
+      <div class="navlinks"><a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="posts.html">Posts</a>
+<a href="projects.html" aria-current="page">Projects</a></div>
+      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
+    </nav>
+  </header>
+  <main class="wrap page" id="content">
+<section id="work">
+<div class="sectionhead"><h1>Projects</h1><p class="intro">Work and school projects in software, games, and information systems.</p></div>
+<div class="filters" aria-label="Filter projects">
+<button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="games" aria-pressed="false">Games</button><button class="filter" data-filter="ai" aria-pressed="false">AI</button><button class="filter" data-filter="web" aria-pressed="false">Web apps</button><button class="filter" data-filter="systems" aria-pressed="false">Systems</button>
+</div>
+<div class="grid" id="projectGrid">
+<article class="card" id="scam" data-category="games"><div class="cardbody"><div class="topline"><span class="category">Capstone · School project</span><span class="status">Featured</span></div><h2>Scam or Safe</h2><p class="desc">An educational game for Windows PC that helps older Filipino adults recognize online scams through simulated phone interactions and everyday digital scenarios.</p><div class="tags"><span class="tag">Unity 6 LTS</span><span class="tag">Windows PC</span><span class="tag">Educational Game</span></div><div class="bottom"><button class="textbtn" data-project="scam">View details ↗</button><span class="ext">Thesis / Capstone</span></div></div></article>
+<article class="card" id="chatbot" data-category="ai">
+  
+  <div class="cardbody">
+    <div class="topline"><span class="category">AI integration · Work project</span><span class="status">Working prototype</span></div>
+    <h2>AI-Powered CLI Chatbot</h2>
+    <p class="desc">A terminal-based chatbot prototype I built at my previous job. It sends user prompts to external AI models and displays their responses.</p>
+    <div class="tags"><span class="tag">Anthropic Claude API</span><span class="tag">OpenAI ChatGPT API</span><span class="tag">Microsoft Azure</span></div>
+    <div class="bottom"><button class="textbtn" data-project="chatbot">View details ↗</button><span class="ext">Terminal-based</span></div>
+  </div>
+</article>
+<article class="card" id="arena" data-category="games"><div class="cardbody"><div class="topline"><span class="category">Game development · School project</span><span class="status">Lead Programmer</span></div><h2>Arena of Atoms</h2><p class="desc">An elemental platform-fighting game inspired by competitive brawlers, featuring periodic-table-themed characters, abilities, damage, and knockback.</p><div class="tags"><span class="tag">Unity</span><span class="tag">Game Programming</span><span class="tag">Combat Mechanics</span></div><div class="bottom"><button class="textbtn" data-project="arena">View details ↗</button></div></div></article>
+<article class="card" id="prone" data-category="web"><div class="cardbody"><div class="topline"><span class="category">Web development · School project</span><span class="status">Firebase</span></div><h2>ProneHub</h2><p class="desc">A web application project using Firebase for backend services.</p><div class="tags"><span class="tag">Firebase</span><span class="tag">Web Application</span></div><div class="bottom"><button class="textbtn" data-project="prone">View details ↗</button><a class="ext" href="https://pronehub-be76b.web.app" target="_blank" rel="noopener">Open project ↗</a></div></div></article>
+<article class="card" id="aswang" data-category="games"><div class="cardbody"><div class="topline"><span class="category">Game development · School project</span></div><h2>Outrun the Aswang</h2><p class="desc">A horror game project inspired by Filipino folklore.</p><div class="tags"><span class="tag">Horror Game</span><span class="tag">Filipino Folklore</span></div><div class="bottom"><button class="textbtn" data-project="aswang">View details ↗</button></div></div></article>
+<article class="card" id="leads" data-category="systems">
+  
+  <div class="cardbody">
+    <div class="topline"><span class="category">Desktop application · Work project</span><span class="status">Excel export</span></div>
+    <h2>Business Lead Finder Pro</h2>
+    <p class="desc">A Python desktop app that searches for businesses by keyword and location using Google Places and exports results to Excel.</p>
+    <div class="tags"><span class="tag">Python</span><span class="tag">CustomTkinter</span><span class="tag">Google Places API</span></div>
+    <div class="bottom"><button class="textbtn" data-project="leads">View details ↗</button><span class="ext">Sample export: 3,520 rows</span></div>
+  </div>
+</article>
+<article class="card" id="rfid" data-category="systems">
+  
+  <div class="cardbody">
+    <div class="topline"><span class="category">Systems development · School project</span><span class="status">Dashboard</span></div>
+    <h2>RFID-EALS</h2>
+    <p class="desc">A school entrance and attendance logging system that uses RFID card scans to record attendance and displays the results in a web dashboard.</p>
+    <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">ESP32</span></div>
+    <div class="bottom"><button class="textbtn" data-project="rfid">View details ↗</button><a class="ext" href="https://frontend-pied-theta-b49489eb4d.vercel.app/dashboard" target="_blank" rel="noopener">Open dashboard ↗</a></div>
+  </div>
+</article>
+<article class="card" id="his" data-category="systems"><div class="cardbody"><div class="topline"><span class="category">Systems development · School project</span></div><h2>Hospital Information System</h2><p class="desc">A hospital information-system project.</p><div class="tags"><span class="tag">Information System</span><span class="tag">Academic Project</span></div><div class="bottom"><button class="textbtn" data-project="his">View details ↗</button></div></div></article>
+</div>
+</section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Alex Chester Maulen</span><a href="#top">Back to top ↑</a></div></footer>
+
+  <dialog id="siteMenu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-heading"><h2 id="menu-title">Navigation</h2><button type="button" class="menu-button" id="closeMenu" autofocus>Close</button></div>
+    <nav class="drawer-links" aria-label="Menu navigation"><a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="posts.html">Posts</a>
+<a href="projects.html" aria-current="page">Projects</a></nav>
+    <fieldset>
+      <legend>Appearance</legend>
+      <label for="theme">Theme</label>
+      <select id="theme"><option value="forest">Forest dark</option><option value="paper">Paper light</option></select>
+      <label for="accent">Accent color</label>
+      <select id="accent"><option value="moss">Moss</option><option value="sky">Sky</option><option value="amber">Amber</option></select>
+      <label class="check"><input id="texture" type="checkbox"> Dotted background</label>
+    </fieldset>
+  </dialog>
+<dialog class="modal" id="projectDialog" aria-labelledby="modalTitle">
+  <button type="button" class="close" id="close" aria-label="Close project details" autofocus>×</button>
+  <div class="kicker" id="modalCategory"></div>
+  <h3 id="modalTitle"></h3>
+  <p id="modalDescription"></p>
+  <div class="tags" id="modalTags"></div>
+  <div id="modalExtra"></div>
+  <div id="modalActions"></div>
+</dialog>
+<script defer src="projects.js"></script>
+</body>
+</html>
