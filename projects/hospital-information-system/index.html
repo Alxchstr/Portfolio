@@ -3,10 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Alex Chester Maulen's developer portfolio">
+  <meta name="description" content="A MariaDB school project with 20 relational tables for patient care, lab work, pharmacy, and billing.">
   <title>Hospital Information System | Alex Chester Maulen</title>
-  <link rel="stylesheet" href="../../portfolio.css?v=19">
-  <script defer src="../../portfolio.js?v=7"></script>
+  <link rel="canonical" href="https://alxchstr.github.io/Portfolio/projects/hospital-information-system/index.html">
+  <meta property="og:title" content="Hospital Information System | Alex Chester Maulen">
+  <meta property="og:description" content="A MariaDB school project with 20 relational tables for patient care, lab work, pharmacy, and billing.">
+  <meta property="og:url" content="https://alxchstr.github.io/Portfolio/projects/hospital-information-system/index.html">
+  <link rel="stylesheet" href="../../portfolio.css?v=20">
+  <script defer src="../../portfolio.js?v=8"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content">Skip to content</a>
@@ -16,32 +20,41 @@
       <div class="navlinks"><a href="../../index.html">Home</a>
 <a href="../../about.html">About</a>
 <a href="../../posts.html">Posts</a>
-<a href="../../projects.html?v=media-19">Projects</a>
+<a href="../../projects.html?v=portfolio-20">Projects</a>
 <a href="../../resume.pdf">Resume</a></div>
-      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
+      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu" aria-expanded="false" hidden>Menu</button>
     </nav>
   </header>
-  <main class="wrap page" id="content">
+  <main class="wrap page" id="content" tabindex="-1">
     <article class="project-detail">
-      <nav class="project-breadcrumb" aria-label="Breadcrumb"><a href="../../projects.html?v=media-19">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Hospital Information System</span></nav>
+      <nav class="project-breadcrumb" aria-label="Breadcrumb"><a href="../../projects.html?v=portfolio-20">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Hospital Information System</span></nav>
       <div class="project-detail-header">
         <p class="category">Systems development · School project</p>
         <h1>Hospital Information System</h1>
-        <div class="tags"><span class="tag">MariaDB</span><span class="tag">SQL</span><span class="tag">phpMyAdmin</span></div>
       </div>
       <div class="project-detail-body">
-        <p class="lead">Our team designed a relational database for a Hospital Information System as a school project. The schema connects patient care, hospital operations, billing, and staff accounts across 20 tables.</p>
-        <div class="project-notes">
-          <h2>What the database covers</h2>
+        <section class="project-description" aria-labelledby="project-overview">
+          <h2 id="project-overview">Project Overview</h2>
+          <p class="lead">A school team project focused on relational database design. Its 20-table schema connects patient care, hospital operations, billing, and staff accounts.</p>
+        </section>
+        <section class="project-notes" aria-labelledby="project-role">
+          <h2 id="project-role">Role and Contributions</h2>
+          <p>The team designed the relational schema, documented table definitions and fields in a data dictionary, and exported the SQL schema with phpMyAdmin.</p>
+        </section>
+        <section class="project-notes" aria-labelledby="project-features">
+          <h2 id="project-features">Key Features</h2>
           <ul>
-            <li><strong>Patient care:</strong> Patient records, appointments, admissions, encounters, and diagnoses.</li>
-            <li><strong>Laboratory and pharmacy:</strong> Lab tests, orders, and results, plus medications, prescriptions, and prescription items.</li>
-            <li><strong>Hospital operations:</strong> Doctors, specializations, departments, wards, bills, and itemized charges.</li>
-            <li><strong>Accounts and auditing:</strong> User accounts, staff roles, and a table for recording system activity.</li>
+            <li><strong>Patient care.</strong> Patient records, appointments, admissions, encounters, and diagnoses.</li>
+            <li><strong>Laboratory and pharmacy.</strong> Lab tests, orders, and results, plus medications, prescriptions, and prescription items.</li>
+            <li><strong>Hospital operations.</strong> Doctors, specializations, departments, wards, bills, and itemized charges.</li>
+            <li><strong>Accounts and auditing.</strong> User accounts, staff roles, and a table for recording system activity.</li>
+            <li><strong>Data integrity.</strong> Primary keys, indexes, and 30 foreign-key constraints connect records such as lab orders and results or bills and their line items.</li>
           </ul>
-          <h2>Database design</h2>
-          <p>We documented the tables and their fields in a data dictionary. The MariaDB schema uses primary keys, indexes, and 30 foreign-key constraints to link related records, such as lab orders and results or bills and their line items. We used phpMyAdmin to export the SQL schema.</p>
-        </div>
+        </section>
+        <section class="project-notes" aria-labelledby="project-technologies">
+          <h2 id="project-technologies">Technologies Used</h2>
+          <div class="tags"><span class="tag">MariaDB</span><span class="tag">SQL</span><span class="tag">phpMyAdmin</span></div>
+        </section>
       </div>
     </article>
   </main>
@@ -69,7 +82,7 @@
     <nav class="drawer-links" aria-label="Menu navigation"><a href="../../index.html">Home</a>
 <a href="../../about.html">About</a>
 <a href="../../posts.html">Posts</a>
-<a href="../../projects.html?v=media-19">Projects</a>
+<a href="../../projects.html?v=portfolio-20">Projects</a>
 <a href="../../resume.pdf">Resume</a></nav>
     <fieldset>
       <legend>Appearance</legend>

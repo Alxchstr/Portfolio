@@ -3,10 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Alex Chester Maulen's developer portfolio">
+  <meta name="description" content="An Android test build for organizing projects and tasks, with an app walkthrough and screenshots.">
   <title>Project Tracker | Alex Chester Maulen</title>
-  <link rel="stylesheet" href="../../portfolio.css?v=19">
-  <script defer src="../../portfolio.js?v=7"></script>
+  <link rel="canonical" href="https://alxchstr.github.io/Portfolio/projects/project-tracker/index.html">
+  <meta property="og:title" content="Project Tracker | Alex Chester Maulen">
+  <meta property="og:description" content="An Android test build for organizing projects and tasks, with an app walkthrough and screenshots.">
+  <meta property="og:url" content="https://alxchstr.github.io/Portfolio/projects/project-tracker/index.html">
+  <link rel="stylesheet" href="../../portfolio.css?v=20">
+  <script defer src="../../portfolio.js?v=8"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content">Skip to content</a>
@@ -16,36 +20,47 @@
       <div class="navlinks"><a href="../../index.html">Home</a>
 <a href="../../about.html">About</a>
 <a href="../../posts.html">Posts</a>
-<a href="../../projects.html?v=media-19">Projects</a>
+<a href="../../projects.html?v=portfolio-20">Projects</a>
 <a href="../../resume.pdf">Resume</a></div>
-      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
+      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu" aria-expanded="false" hidden>Menu</button>
     </nav>
   </header>
-  <main class="wrap page" id="content">
+  <main class="wrap page" id="content" tabindex="-1">
     <article class="project-detail">
-      <nav class="project-breadcrumb" aria-label="Breadcrumb"><a href="../../projects.html?v=media-19">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Project Tracker</span></nav>
+      <nav class="project-breadcrumb" aria-label="Breadcrumb"><a href="../../projects.html?v=portfolio-20">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Project Tracker</span></nav>
       <div class="project-detail-header">
         <p class="category">Mobile app · School project</p>
         <h1>Project Tracker</h1>
-        <div class="tags"><span class="tag">Android</span><span class="tag">Firebase</span><span class="tag">Task management</span></div>
       </div>
       <div class="project-detail-body">
-        <p class="lead">Project Tracker is a mobile app for organizing projects and keeping track of their tasks. The Android test build shows a sign-in screen, a project list, project details, and a task board.</p>
-        <section class="project-demo">
-          <h2>Mobile walkthrough</h2>
-          <video controls playsinline preload="metadata" width="280" height="622" aria-label="Project Tracker Android app walkthrough">
+        <section class="project-description" aria-labelledby="project-overview">
+          <h2 id="project-overview">Project Overview</h2>
+          <p class="lead">A mobile app for organizing projects and tracking the tasks associated with them.</p>
+        </section>
+        <section class="project-notes" aria-labelledby="project-features">
+          <h2 id="project-features">Key Features</h2>
+          <ul>
+            <li>The Android test build includes sign-in, a project list, project details, and a task board.</li>
+          </ul>
+        </section>
+        <section class="project-notes" aria-labelledby="project-technologies">
+          <h2 id="project-technologies">Technologies Used</h2>
+          <div class="tags"><span class="tag">Android</span><span class="tag">Firebase</span></div>
+        </section>
+        <section class="project-demo" aria-labelledby="project-demonstration">
+          <h2 id="project-demonstration">Project Demonstration</h2>
+          <h3>Mobile walkthrough</h3>
+          <video controls playsinline preload="none" poster="mobile-poster.webp" width="280" height="622" aria-label="Project Tracker Android app walkthrough">
               <source src="mobile-demo.mp4" type="video/mp4">
               <a href="mobile-demo.mp4">Open the video</a>.
             </video>
-        </section>
-        <section class="project-demo">
-          <h2>Screenshots</h2>
+          <h3>Screenshots</h3>
           <div class="project-gallery project-gallery-mobile">
-            <figure><a href="sign-in.webp"><img src="sign-in.webp" alt="Sign-in screen" loading="lazy" width="160" height="356"></a><figcaption>Sign-in screen</figcaption></figure>
-            <figure><a href="projects.webp"><img src="projects.webp" alt="Project list" loading="lazy" width="160" height="356"></a><figcaption>Project list</figcaption></figure>
-            <figure><a href="new-project.webp"><img src="new-project.webp" alt="Create a project" loading="lazy" width="160" height="356"></a><figcaption>Create a project</figcaption></figure>
-            <figure><a href="project-details.webp"><img src="project-details.webp" alt="Project details" loading="lazy" width="160" height="356"></a><figcaption>Project details</figcaption></figure>
-            <figure><a href="task-board.webp"><img src="task-board.webp" alt="Task board" loading="lazy" width="160" height="356"></a><figcaption>Task board</figcaption></figure>
+            <figure><a href="sign-in.webp"><img src="sign-in.webp" alt="Sign-in screen" loading="lazy" width="160" height="356" decoding="async"></a><figcaption>Sign-in screen</figcaption></figure>
+            <figure><a href="projects.webp"><img src="projects.webp" alt="Project list" loading="lazy" width="160" height="356" decoding="async"></a><figcaption>Project list</figcaption></figure>
+            <figure><a href="new-project.webp"><img src="new-project.webp" alt="Create a project" loading="lazy" width="160" height="356" decoding="async"></a><figcaption>Create a project</figcaption></figure>
+            <figure><a href="project-details.webp"><img src="project-details.webp" alt="Project details" loading="lazy" width="160" height="356" decoding="async"></a><figcaption>Project details</figcaption></figure>
+            <figure><a href="task-board.webp"><img src="task-board.webp" alt="Task board" loading="lazy" width="160" height="356" decoding="async"></a><figcaption>Task board</figcaption></figure>
           </div>
         </section>
       </div>
@@ -75,7 +90,7 @@
     <nav class="drawer-links" aria-label="Menu navigation"><a href="../../index.html">Home</a>
 <a href="../../about.html">About</a>
 <a href="../../posts.html">Posts</a>
-<a href="../../projects.html?v=media-19">Projects</a>
+<a href="../../projects.html?v=portfolio-20">Projects</a>
 <a href="../../resume.pdf">Resume</a></nav>
     <fieldset>
       <legend>Appearance</legend>

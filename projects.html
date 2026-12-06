@@ -3,10 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Alex Chester Maulen's developer portfolio">
+  <meta name="description" content="Explore Alex Chester Maulen’s game, software, AI integration, and automation projects, with project details and available demonstrations.">
   <title>Projects | Alex Chester Maulen</title>
-  <link rel="stylesheet" href="portfolio.css?v=19">
-  <script defer src="portfolio.js?v=7"></script>
+  <link rel="canonical" href="https://alxchstr.github.io/Portfolio/projects.html">
+  <meta property="og:title" content="Projects | Alex Chester Maulen">
+  <meta property="og:description" content="Explore Alex Chester Maulen’s game, software, AI integration, and automation projects, with project details and available demonstrations.">
+  <meta property="og:url" content="https://alxchstr.github.io/Portfolio/projects.html">
+  <link rel="stylesheet" href="portfolio.css?v=20">
+  <script defer src="portfolio.js?v=8"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content">Skip to content</a>
@@ -16,132 +20,133 @@
       <div class="navlinks"><a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="posts.html">Posts</a>
-<a href="projects.html?v=media-19" aria-current="page">Projects</a>
+<a href="projects.html?v=portfolio-20" aria-current="page">Projects</a>
 <a href="resume.pdf">Resume</a></div>
-      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
+      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu" aria-expanded="false" hidden>Menu</button>
     </nav>
   </header>
-  <main class="wrap page project-index" id="content">
+  <main class="wrap page project-index" id="content" tabindex="-1">
 <section id="work">
-<div class="sectionhead"><h1>Projects</h1><p class="intro">Work and school projects in software, games, and information systems.</p></div>
-<div class="filters" aria-label="Filter projects">
-<button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="games" aria-pressed="false">Games</button><button class="filter" data-filter="ai" aria-pressed="false">AI</button><button class="filter" data-filter="web" aria-pressed="false">Web apps</button><button class="filter" data-filter="mobile" aria-pressed="false">Mobile apps</button><button class="filter" data-filter="systems" aria-pressed="false">Systems</button>
+<div class="sectionhead"><h1>Projects</h1><p class="intro">Work and school projects in game development, software, AI integration, and automation.</p></div>
+<div class="filters" role="group" aria-label="Filter projects">
+<button type="button" class="filter active" data-filter="all" aria-pressed="true">All projects</button><button type="button" class="filter" data-filter="games" aria-pressed="false">Games</button><button type="button" class="filter" data-filter="ai" aria-pressed="false">AI</button><button type="button" class="filter" data-filter="web" aria-pressed="false">Web apps</button><button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile apps</button><button type="button" class="filter" data-filter="systems" aria-pressed="false">Systems</button>
 </div>
+<p id="filter-status" class="visually-hidden" role="status"></p>
 <div class="project-grid" id="projectGrid">
 <article class="card project-card" id="scam" data-category="games">
-      <a class="project-link" href="projects/scam-or-safe/index.html" aria-labelledby="scam-title">
-        <div class="project-cover"><img src="projects/scam-or-safe/menu.webp" alt="" width="1280" height="720"></div>
+      <a class="project-link" href="projects/scam-or-safe/index.html" aria-labelledby="scam-title" aria-describedby="scam-description">
+        <div class="project-cover"><img src="projects/scam-or-safe/menu.webp" alt="" width="1280" height="720" decoding="async"></div>
         <div class="project-card-body">
           <p class="category">Capstone · School project</p>
           <h2 id="scam-title">Scam or Safe</h2>
-          <p class="desc">A Unity PC game that teaches older Filipino adults to spot online scams.</p>
-          <div class="tags"><span class="tag">Unity 6 LTS</span><span class="tag">Windows PC</span><span class="tag">Educational Game</span></div>
+          <p class="desc" id="scam-description">A Unity game for Windows that helps older Filipino adults recognize online scams.</p>
+          <div class="tags"><span class="tag">Unity 6 LTS</span><span class="tag">Windows PC</span><span class="tag">Lead Programmer</span></div>
         </div>
       </a>
     </article>
 <article class="card project-card" id="chatbot" data-category="ai">
-      <a class="project-link" href="projects/ai-powered-cli-chatbot/index.html" aria-labelledby="chatbot-title">
+      <a class="project-link" href="projects/ai-powered-cli-chatbot/index.html" aria-labelledby="chatbot-title" aria-describedby="chatbot-description">
         <div class="project-cover project-illustration cover-chatbot" aria-hidden="true">
           <div class="cover-label"><span>Command line</span><strong>AI-Powered CLI Chatbot</strong><span>Prompt → API → Response</span></div>
         </div>
         <div class="project-card-body">
           <p class="category">AI &amp; API integration · Work project</p>
           <h2 id="chatbot-title">AI-Powered CLI Chatbot</h2>
-          <p class="desc">A terminal chatbot that sends prompts to Claude and OpenAI APIs.</p>
+          <p class="desc" id="chatbot-description">A command-line chatbot prototype that sends prompts to Claude and OpenAI.</p>
           <div class="tags"><span class="tag">Anthropic Claude API</span><span class="tag">OpenAI ChatGPT API</span><span class="tag">Microsoft Azure</span></div>
         </div>
       </a>
     </article>
 <article class="card project-card" id="arena" data-category="games">
-      <a class="project-link" href="projects/arena-of-atoms/index.html" aria-labelledby="arena-title">
-        <div class="project-cover"><img src="projects/arena-of-atoms/main-menu.webp" alt="" loading="lazy"></div>
+      <a class="project-link" href="projects/arena-of-atoms/index.html" aria-labelledby="arena-title" aria-describedby="arena-description">
+        <div class="project-cover"><img src="projects/arena-of-atoms/main-menu.webp" alt="" loading="lazy" width="1280" height="720" decoding="async"></div>
         <div class="project-card-body">
           <p class="category">Game development · School project</p>
           <h2 id="arena-title">Arena of Atoms</h2>
-          <p class="desc">A Unity platform fighter with elemental abilities, damage, and knockback.</p>
-          <div class="tags"><span class="tag">Unity</span><span class="tag">Game Programming</span><span class="tag">Combat Mechanics</span></div>
+          <p class="desc" id="arena-description">A Unity platform fighter with elemental abilities and knockback.</p>
+          <div class="tags"><span class="tag">Unity</span><span class="tag">Lead Programmer</span><span class="tag">Combat mechanics</span></div>
         </div>
       </a>
     </article>
 <article class="card project-card" id="prone" data-category="web">
-      <a class="project-link" href="projects/pronehub/index.html" aria-labelledby="prone-title">
-        <div class="project-cover project-cover-contained"><img src="projects/pronehub/pronehub-logo.webp" alt="" loading="lazy"></div>
+      <a class="project-link" href="projects/pronehub/index.html" aria-labelledby="prone-title" aria-describedby="prone-description">
+        <div class="project-cover project-cover-contained"><img src="projects/pronehub/pronehub-logo.webp" alt="" loading="lazy" width="393" height="86" decoding="async"></div>
         <div class="project-card-body">
           <p class="category">Web development · School project</p>
           <h2 id="prone-title">ProneHub</h2>
-          <p class="desc">A web app for finding and reporting road hazards and accident-prone areas.</p>
+          <p class="desc" id="prone-description">A web app for finding and reporting road hazards and accident-prone areas.</p>
           <div class="tags"><span class="tag">Firebase</span><span class="tag">Web Application</span></div>
         </div>
       </a>
     </article>
 <article class="card project-card" id="tracker" data-category="mobile">
-      <a class="project-link" href="projects/project-tracker/index.html" aria-labelledby="tracker-title">
-        <div class="project-cover project-cover-contained"><img src="projects/project-tracker/projects.webp" alt="" loading="lazy"></div>
+      <a class="project-link" href="projects/project-tracker/index.html" aria-labelledby="tracker-title" aria-describedby="tracker-description">
+        <div class="project-cover project-cover-contained"><img src="projects/project-tracker/projects.webp" alt="" loading="lazy" width="576" height="1280" decoding="async"></div>
         <div class="project-card-body">
           <p class="category">Mobile app · School project</p>
           <h2 id="tracker-title">Project Tracker</h2>
-          <p class="desc">An Android app for creating projects and organizing their tasks.</p>
+          <p class="desc" id="tracker-description">An Android test build for organizing projects and tracking tasks.</p>
           <div class="tags"><span class="tag">Android</span><span class="tag">Firebase</span><span class="tag">Task management</span></div>
         </div>
       </a>
     </article>
 <article class="card project-card" id="aswang" data-category="games mobile">
-      <a class="project-link" href="projects/outrun-the-aswang/index.html" aria-labelledby="aswang-title">
-        <div class="project-cover project-cover-contained"><img src="projects/outrun-the-aswang/gameplay-preview.webp" alt="" loading="lazy"></div>
+      <a class="project-link" href="projects/outrun-the-aswang/index.html" aria-labelledby="aswang-title" aria-describedby="aswang-description">
+        <div class="project-cover project-cover-contained"><img src="projects/outrun-the-aswang/gameplay-preview.webp" alt="" loading="lazy" width="576" height="1280" decoding="async"></div>
         <div class="project-card-body">
           <p class="category">Game development · School project</p>
           <h2 id="aswang-title">Outrun the Aswang</h2>
-          <p class="desc">A Strava-inspired mobile game that tracks your real-world movement in real time.</p>
-          <div class="tags"><span class="tag">Mobile Fitness</span><span class="tag">Filipino Folklore</span></div>
+          <p class="desc" id="aswang-description">A Strava-inspired mobile game that turns real-world walks and runs into gameplay.</p>
+          <div class="tags"><span class="tag">Mobile fitness</span><span class="tag">Filipino folklore</span></div>
         </div>
       </a>
     </article>
 <article class="card project-card" id="leads" data-category="systems">
-      <a class="project-link" href="projects/business-lead-finder-pro/index.html" aria-labelledby="leads-title">
+      <a class="project-link" href="projects/business-lead-finder-pro/index.html" aria-labelledby="leads-title" aria-describedby="leads-description">
         <div class="project-cover project-illustration cover-leads" aria-hidden="true">
           <div class="cover-label"><span>Python desktop application</span><strong>Business Lead Finder Pro</strong><span>Google Places → Excel</span></div>
         </div>
         <div class="project-card-body">
           <p class="category">Desktop application · Work project</p>
           <h2 id="leads-title">Business Lead Finder Pro</h2>
-          <p class="desc">A Python desktop app that finds businesses and exports leads to Excel.</p>
+          <p class="desc" id="leads-description">A Python desktop app that finds business leads and exports them to Excel.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">CustomTkinter</span><span class="tag">Google Places API</span></div>
         </div>
       </a>
     </article>
 <article class="card project-card" id="rfid" data-category="web systems">
-      <a class="project-link" href="projects/rfid-eals/index.html" aria-labelledby="rfid-title">
+      <a class="project-link" href="projects/rfid-eals/index.html" aria-labelledby="rfid-title" aria-describedby="rfid-description">
         <div class="project-cover project-illustration cover-rfid" aria-hidden="true">
           <div class="cover-label"><span>Attendance system</span><strong>RFID-EALS</strong><span>RFID tap → Attendance log</span></div>
         </div>
         <div class="project-card-body">
           <p class="category">Web app &amp; RFID system · School project</p>
           <h2 id="rfid-title">RFID-EALS</h2>
-          <p class="desc">An RFID attendance system with a web dashboard for school records.</p>
+          <p class="desc" id="rfid-description">An RFID attendance system with a dashboard for reviewing school attendance logs.</p>
           <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">ESP32</span></div>
         </div>
       </a>
     </article>
 <article class="card project-card" id="his" data-category="systems">
-      <a class="project-link" href="projects/hospital-information-system/index.html" aria-labelledby="his-title">
+      <a class="project-link" href="projects/hospital-information-system/index.html" aria-labelledby="his-title" aria-describedby="his-description">
         <div class="project-cover project-illustration cover-his" aria-hidden="true">
           <div class="cover-label"><span>Relational database</span><strong>Hospital Information System</strong><span>Patient care · Laboratory · Billing</span></div>
         </div>
         <div class="project-card-body">
           <p class="category">Systems development · School project</p>
           <h2 id="his-title">Hospital Information System</h2>
-          <p class="desc">A 20-table hospital database for patient care, lab work, pharmacy, and billing.</p>
+          <p class="desc" id="his-description">A 20-table hospital database for patient care, lab work, pharmacy, and billing.</p>
           <div class="tags"><span class="tag">MariaDB</span><span class="tag">SQL</span><span class="tag">phpMyAdmin</span></div>
         </div>
       </a>
     </article>
 <article class="card project-card" id="capstrike" data-category="games mobile">
-      <a class="project-link" href="projects/capstrike/index.html" aria-labelledby="capstrike-title">
-        <div class="project-cover"><img src="projects/capstrike/main-menu.webp" alt="" loading="lazy"></div>
+      <a class="project-link" href="projects/capstrike/index.html" aria-labelledby="capstrike-title" aria-describedby="capstrike-description">
+        <div class="project-cover"><img src="projects/capstrike/main-menu.webp" alt="" loading="lazy" width="1280" height="576" decoding="async"></div>
         <div class="project-card-body">
           <p class="category">Game development · School project</p>
           <h2 id="capstrike-title">CapStrike</h2>
-          <p class="desc">A 2v2 mobile arcade sports game designed for local Wi-Fi matches.</p>
+          <p class="desc" id="capstrike-description">A concept for a 2v2 mobile arcade sports game over local Wi-Fi.</p>
           <div class="tags"><span class="tag">2D arcade sports</span><span class="tag">Mobile</span><span class="tag">Local multiplayer</span></div>
         </div>
       </a>
@@ -172,7 +177,7 @@
     <nav class="drawer-links" aria-label="Menu navigation"><a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="posts.html">Posts</a>
-<a href="projects.html?v=media-19" aria-current="page">Projects</a>
+<a href="projects.html?v=portfolio-20" aria-current="page">Projects</a>
 <a href="resume.pdf">Resume</a></nav>
     <fieldset>
       <legend>Appearance</legend>
@@ -183,6 +188,6 @@
       <label class="check"><input id="texture" type="checkbox"> Dotted background</label>
     </fieldset>
   </dialog>
-<script defer src="projects.js?v=5"></script>
+<script defer src="projects.js?v=6"></script>
 </body>
 </html>

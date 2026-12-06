@@ -1,11 +1,18 @@
 const menu = document.getElementById("siteMenu");
+const menuButton = document.querySelector("header .menu-button");
 const appearance = [
   { control: document.getElementById("theme"), key: "theme" },
   { control: document.getElementById("accent"), key: "accent" },
   { control: document.getElementById("texture"), key: "texture" },
 ];
 
-document.querySelector(".menu-button").addEventListener("click", () => menu.showModal());
+menuButton.hidden = false;
+menuButton.closest("nav").dataset.menuReady = "";
+menuButton.addEventListener("click", () => {
+  menu.showModal();
+  menuButton.setAttribute("aria-expanded", "true");
+});
+menu.addEventListener("close", () => menuButton.setAttribute("aria-expanded", "false"));
 document.getElementById("closeMenu").addEventListener("click", () => menu.close());
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -237,4 +244,15 @@ if (backToTop) {
   window.addEventListener("resize", updateBackToTop);
   window.addEventListener("pageshow", updateBackToTop);
   updateBackToTop();
+}
+
+const projectVideos = document.querySelectorAll(".project-demo video");
+if (projectVideos.length > 1) {
+  for (const video of projectVideos) {
+    video.addEventListener("play", () => {
+      for (const other of projectVideos) {
+        if (other !== video && !other.paused) other.pause();
+      }
+    });
+  }
 }

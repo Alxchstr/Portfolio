@@ -3,10 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Alex Chester Maulen's developer portfolio">
+  <meta name="description" content="Technical notes on Excel export deduplication and using AI APIs from a command-line chatbot.">
   <title>Posts | Alex Chester Maulen</title>
-  <link rel="stylesheet" href="portfolio.css?v=19">
-  <script defer src="portfolio.js?v=7"></script>
+  <link rel="canonical" href="https://alxchstr.github.io/Portfolio/posts.html">
+  <meta property="og:title" content="Posts | Alex Chester Maulen">
+  <meta property="og:description" content="Technical notes on Excel export deduplication and using AI APIs from a command-line chatbot.">
+  <meta property="og:url" content="https://alxchstr.github.io/Portfolio/posts.html">
+  <link rel="stylesheet" href="portfolio.css?v=20">
+  <script defer src="portfolio.js?v=8"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content">Skip to content</a>
@@ -16,24 +20,24 @@
       <div class="navlinks"><a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="posts.html" aria-current="page">Posts</a>
-<a href="projects.html?v=media-19">Projects</a>
+<a href="projects.html?v=portfolio-20">Projects</a>
 <a href="resume.pdf">Resume</a></div>
-      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu">Menu</button>
+      <button class="menu-button" type="button" aria-haspopup="dialog" aria-controls="siteMenu" aria-expanded="false" hidden>Menu</button>
     </nav>
   </header>
-  <main class="wrap page" id="content">
+  <main class="wrap page" id="content" tabindex="-1">
 
     <section class="reading" aria-labelledby="posts-title">
       <h1 id="posts-title">Posts</h1>
-      <p class="lead">Short technical notes from my projects.</p>
+      <p class="lead">Technical notes on project implementation and testing.</p>
       <details id="excel-export">
         <summary>Keeping duplicate leads out of Excel</summary>
-        <p>Business Lead Finder Pro tracks Google Place IDs in its Excel export. When a lead with the same ID is exported again, the exporter skips it. A local test confirmed that the first export added the sample lead and the second detected the duplicate.</p>
+        <p>Business Lead Finder Pro uses Google Place IDs to skip duplicate leads before writing results to Excel. In a local test, the first export added a sample lead and the second skipped the same record.</p>
         <a href="projects/business-lead-finder-pro/index.html">Business Lead Finder Pro ↗</a>
       </details>
       <details id="terminal-chatbot">
         <summary>How the terminal chatbot handles a prompt</summary>
-        <p>The prototype takes a prompt from a terminal, sends it to an external AI model through its API, and displays the response in the same terminal. I integrated Anthropic Claude and OpenAI APIs and worked with Microsoft Azure as part of the development environment.</p>
+        <p>The chatbot sends prompts from the command line to the Anthropic Claude or OpenAI API, then prints the response in the terminal. The development environment included Microsoft Azure.</p>
         <a href="projects/ai-powered-cli-chatbot/index.html">AI-Powered CLI Chatbot ↗</a>
       </details>
     </section>
@@ -62,7 +66,7 @@
     <nav class="drawer-links" aria-label="Menu navigation"><a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="posts.html" aria-current="page">Posts</a>
-<a href="projects.html?v=media-19">Projects</a>
+<a href="projects.html?v=portfolio-20">Projects</a>
 <a href="resume.pdf">Resume</a></nav>
     <fieldset>
       <legend>Appearance</legend>
