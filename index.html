@@ -28,12 +28,18 @@
         <h1 id="name">Alex Chester Maulen</h1>
         <p class="lead">I build games, web apps, and tools. My projects span a Unity capstone on scam awareness, a Python tool for finding business leads, and a terminal-based AI chatbot.</p>
         <div class="hero-links"><a class="action" href="projects.html">Browse projects ↗</a><a href="about.html">About me</a></div>
-        <div class="hero-links">
-          <button class="menu-button" type="button" id="click-me">Click me</button>
-          <span id="click-status" role="status"><strong id="click-count">0</strong> clicks<span id="click-feedback"></span></span>
-        </div>
       </div>
-      <div class="monogram" aria-hidden="true">AC</div>
+      <section class="click-card" aria-labelledby="click-title">
+        <details class="click-info">
+          <summary aria-label="About the click counter">i</summary>
+          <p id="click-explanation">Your clicks are saved in this browser. A shared total appears when the counter service is connected.</p>
+        </details>
+        <h2 id="click-title">Clicks</h2>
+        <p class="click-total" id="click-count">0</p>
+        <button class="click-button" type="button" id="click-me">Click me</button>
+        <p class="click-personal" id="click-status" role="status">You’ve clicked 0 times</p>
+        <p class="click-service" id="click-service" role="status" hidden></p>
+      </section>
     </section>
     <section aria-labelledby="featured">
       <div class="section-title"><h2 id="featured">Featured projects</h2><a href="projects.html">All projects ↗</a></div>

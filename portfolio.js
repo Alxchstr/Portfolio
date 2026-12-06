@@ -12,30 +12,66 @@ document.getElementById("year").textContent = new Date().getFullYear();
 const clickButton = document.getElementById("click-me");
 if (clickButton) {
   const display = document.getElementById("click-count");
-  const feedback = document.getElementById("click-feedback");
+  const status = document.getElementById("click-status");
+  const service = document.getElementById("click-service");
+  const endpoint = clickButton.dataset.endpoint;
   const key = "portfolio-click-count";
   let count = 0n;
 
-  function readCount(fallback) {
+  function readCount() {
     try {
       const saved = localStorage.getItem(key);
       if (saved && /^\d+$/.test(saved)) return BigInt(saved);
     } catch {
-      // The counter still works during this visit.
+      // The count can still update for this visit.
     }
-    return fallback;
+    return count;
   }
 
-  count = readCount(count);
-  display.textContent = count.toLocaleString("en-US");
-  clickButton.addEventListener("click", () => {
-    count = readCount(count) + 1n;
-    display.textContent = count.toLocaleString("en-US");
-    feedback.textContent = " · You’ve clicked me!";
+  function showPersonalCount() {
+    status.textContent = `You’ve clicked ${count.toLocaleString("en-US")} ${count === 1n ? "time" : "times"}`;
+    if (!endpoint) display.textContent = count.toLocaleString("en-US");
+  }
+
+  async function refreshTotal(method) {
+    service.hidden = true;
+    try {
+      const response = await fetch(endpoint, { method, signal: AbortSignal.timeout(6000) });
+      if (!response.ok) throw new Error("Counter request failed.");
+      const { total } = await response.json();
+      if (typeof total !== "string" || !/^\d+$/.test(total)) throw new Error("Invalid counter total.");
+      display.textContent = BigInt(total).toLocaleString("en-US");
+    } catch {
+      service.textContent = method === "POST" ? "Your click was saved on this device. The shared total could not be confirmed." : "Shared total currently unavailable.";
+      service.hidden = false;
+    }
+  }
+
+  count = readCount();
+  showPersonalCount();
+  if (endpoint) {
+    document.getElementById("click-title").textContent = "Total clicks";
+    document.getElementById("click-explanation").textContent =
+      "The total counts clicks from everyone using this site. Your personal count is saved in this browser.";
+    display.textContent = "…";
+    clickButton.disabled = true;
+    refreshTotal("GET").finally(() => { clickButton.disabled = false; });
+  }
+  clickButton.addEventListener("click", async () => {
+    count = readCount() + 1n;
     try {
       localStorage.setItem(key, String(count));
     } catch {
       // The current visitor can still see the count.
+    }
+    showPersonalCount();
+    if (endpoint) {
+      clickButton.disabled = true;
+      try {
+        await refreshTotal("POST");
+      } finally {
+        clickButton.disabled = false;
+      }
     }
   });
 }

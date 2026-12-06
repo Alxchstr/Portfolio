@@ -1,0 +1,14 @@
+name = "alxchstr-portfolio-counter"
+main = "worker.mjs"
+compatibility_date = "2026-12-06"
+
+[vars]
+PORTFOLIO_ORIGIN = "https://alxchstr.github.io"
+
+[[durable_objects.bindings]]
+name = "CLICK_COUNTER"
+class_name = "ClickCounter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ClickCounter"]
